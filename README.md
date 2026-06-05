@@ -42,13 +42,18 @@ Deep learning project focused on converting Catalan audio into text using neural
 
 ---
 
-### 📌 [Titanic Survival Prediction](https://github.com/marsaal/titanic-classification)
-Classification project solving the Titanic passenger survival problem using data preprocessing, feature engineering, and machine learning models.
+### 📌 [Image colorization](https://github.com/marsaal/Landscape-colorization)
+Image colorization applied to landscape pictures, comparing traditional (scribble based) and deep learning techniques.
 
 ---
 
 ### 📌 [Musical Segmentation](https://github.com/marsaal/musical-segmentation)
 Unsupervised learning project that detects user musical preferences using clustering algorithms.
+
+---
+
+### 📌 [Titanic Survival Prediction](https://github.com/marsaal/titanic-classification)
+Classification project solving the Titanic passenger survival problem using data preprocessing, feature engineering, and machine learning models.
 
 ---
 
