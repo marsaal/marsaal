@@ -35,7 +35,7 @@ Thesis: automated reading-difficulty detection from children's oral reading audi
 ---
 
 ## Selected Projects
-### 📌 [Reading Difficulty Detection (TFG)](https://github.com/marsaal/REPLACE-WITH-TFG-REPO)
+### 📌 [Reading Difficulty Detection (TFG)](https://github.com/marsaal/dyslexia-detection)
 Bachelor's thesis: hybrid model fusing tabular fluency/error features with pretrained neural audio backbones (WavLM, wav2vec2, PANNs) for automated reading-difficulty screening from children's oral reading audio. Subject-level cross-validation, bootstrap CIs, SHAP interpretability. AUC-ROC 0.974 (hold-out).
 
 ### 📌 [Catalan Speech to Text](https://github.com/marsaal/speech-to-text)
